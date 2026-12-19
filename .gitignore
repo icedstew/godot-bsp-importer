@@ -1,0 +1,4 @@
+.godot/
+/maps*/
+*.pk3
+*.bsp
